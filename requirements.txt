@@ -1,0 +1,38 @@
+# MyDailyCoach - Database Dependencies
+# Core database requirements
+
+# PostgreSQL adapter for Python
+psycopg2-binary==2.9.9
+
+# Alternative if psycopg2-binary doesn't work on Windows
+# psycopg2==2.9.9
+
+# Data handling and analysis
+pandas==2.1.4
+numpy==1.24.3
+
+# Date and time handling
+python-dateutil==2.8.2
+
+# Environment variables management
+python-dotenv==1.0.0
+
+# Type hints support
+typing-extensions==4.8.0
+
+# Testing framework
+pytest==7.4.3
+pytest-cov==4.1.0
+
+# Code quality
+black==23.11.0
+flake8==6.1.0
+mypy==1.7.1
+
+# Development tools
+ipython==8.17.2
+jupyter==1.0.0
+
+# Optional: For advanced database features
+# SQLAlchemy==2.0.23
+# alembic==1.12.1
