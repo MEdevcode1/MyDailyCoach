@@ -9,7 +9,7 @@ import psycopg2
 from psycopg2 import sql
 from datetime import datetime
 from typing import Optional, List, Dict, Any
-from .database import get_db_cursor
+from database import get_db_cursor
 
 # ============================================================================
 # CRUD OPERATIONS - BASIC FUNCTIONS

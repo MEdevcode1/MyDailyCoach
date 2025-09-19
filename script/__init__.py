@@ -6,7 +6,7 @@ Includes user management, habits, tasks, and progress tracking.
 """
 
 # Import all functions from the utility modules
-from .users import (
+from users import (
     add_user,
     get_user,
     update_user,
@@ -21,7 +21,7 @@ from .users import (
     drop_column_from_users
 )
 
-from .habits import (
+from habits import (
     add_habit,
     get_habit,
     update_habit,
@@ -36,7 +36,7 @@ from .habits import (
     duplicate_habit
 )
 
-from .tasks import (
+from tasks import (
     add_task,
     get_task,
     update_task,
@@ -54,7 +54,7 @@ from .tasks import (
     get_tasks_by_habit
 )
 
-from .progress import (
+from progress import (
     add_progress,
     get_progress,
     update_progress,
@@ -69,7 +69,7 @@ from .progress import (
     get_progress_count
 )
 
-from .database import (
+from database import (
     get_db_cursor,
     test_db_connection,
     get_db_info,
